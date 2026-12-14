@@ -1,0 +1,9 @@
+# Runtime dependencies for the FTIR-Plastics audit scripts.
+# Install with:  python -m pip install -r requirements.txt
+
+# Required by both scripts
+numpy>=1.20
+
+# Optional: only used by sensitivity_analysis.py to draw the
+# threshold-scaling figure (the script skips the figure if it is missing)
+matplotlib>=3.3

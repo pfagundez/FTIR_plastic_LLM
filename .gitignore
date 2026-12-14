@@ -1,0 +1,21 @@
+# Local virtual environment (recreate with setup_env.bat / setup_env.sh)
+.venv/
+
+# Raw data: download from Zenodo (see README), ~290 MB
+plastics_raw/
+
+# Generated outputs (regenerate by running the scripts)
+audit_*.csv
+audit_summary.txt
+sensitivity_*.csv
+sensitivity_*.png
+audit_out/
+sens_out/
+
+# Python / OS / editor clutter
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

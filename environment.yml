@@ -1,0 +1,10 @@
+# Conda alternative to requirements.txt
+#   conda env create -f environment.yml
+#   conda activate ftir-audit
+name: ftir-audit
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.8
+  - numpy>=1.20
+  - matplotlib>=3.3
